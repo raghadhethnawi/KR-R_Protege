@@ -1,0 +1,573 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/raghadhethnawi/ontologies/2025/11/untitled-ontology-5/"
+     xml:base="http://www.semanticweb.org/raghadhethnawi/ontologies/2025/11/untitled-ontology-5/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:knowledge_city_ai_center="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#">
+    <owl:Ontology rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center">
+        <owl:versionIRI rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center/1.0.0"/>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#aimsAt -->
+
+    <owl:ObjectProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#aimsAt">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchCenter"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#collaboratesWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#collaboratesWith">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchCenter"/>
+        <rdfs:range rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Organization"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#executes -->
+
+    <owl:ObjectProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#executes">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchCenter"/>
+        <rdfs:range rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#hasMember -->
+
+    <owl:ObjectProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#hasMember">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchTeam"/>
+        <rdfs:range rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#hasPhase -->
+
+    <owl:ObjectProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#hasPhase">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project"/>
+        <rdfs:range rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Phase"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#hasTeam -->
+
+    <owl:ObjectProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#hasTeam">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project"/>
+        <rdfs:range rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchTeam"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#supervises -->
+
+    <owl:ObjectProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#supervises">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Manager"/>
+        <rdfs:range rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#usesData -->
+
+    <owl:ObjectProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#usesData">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit"/>
+        <rdfs:range rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Data"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#worksIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#worksIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Person"/>
+        <rdfs:range rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#dataType -->
+
+    <owl:DatatypeProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#dataType">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Data"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#endDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#endDate">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#projectName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#projectName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#researcherCount -->
+
+    <owl:DatatypeProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#researcherCount">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#startDate -->
+
+    <owl:DatatypeProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#startDate">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#unitName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#unitName">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+        <rdfs:domain rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ArabicText -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ArabicText">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#TextData"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Company -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Company">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Organization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ComputerVisionUnit -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ComputerVisionUnit">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#usesData"/>
+                <owl:someValuesFrom rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Image"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#usesData"/>
+                <owl:someValuesFrom rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Video"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Data -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Data"/>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#EnglishText -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#EnglishText">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#TextData"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#EvaluationPhase -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#EvaluationPhase">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Phase"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ExecutionPhase -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ExecutionPhase">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Phase"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#GraduateStudent -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#GraduateStudent">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Image -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Image">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Manager -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Manager">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#NLPUnit -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#NLPUnit">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#usesData"/>
+                <owl:someValuesFrom>
+                    <owl:Class>
+                        <owl:unionOf rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ArabicText"/>
+                            <rdf:Description rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#EnglishText"/>
+                        </owl:unionOf>
+                    </owl:Class>
+                </owl:someValuesFrom>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Organization -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Organization"/>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Person -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Person"/>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Phase -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Phase"/>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#PlanningPhase -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#PlanningPhase">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Phase"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#hasPhase"/>
+                <owl:someValuesFrom rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Phase"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchCenter -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchCenter"/>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchTeam -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchTeam">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#hasMember"/>
+                <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Person"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Researcher -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Researcher">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#RoboticsUnit -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#RoboticsUnit">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#usesData"/>
+                <owl:someValuesFrom rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#SensoryData"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#SensoryData -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#SensoryData">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#TextData -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#TextData">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Unit"/>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#University -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#University">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Organization"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Video -->
+
+    <owl:Class rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Video">
+        <rdfs:subClassOf rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Data"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#AI_Research_Center -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#AI_Research_Center">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchCenter"/>
+        <knowledge_city_ai_center:collaboratesWith rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Google"/>
+        <knowledge_city_ai_center:collaboratesWith rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#NNU"/>
+        <knowledge_city_ai_center:executes rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ArabicTextDataset -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ArabicTextDataset">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ArabicText"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#CVUnit -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#CVUnit">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ComputerVisionUnit"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Dr_Amjad -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Dr_Amjad">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Manager"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Google -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Google">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Organization"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ImageDataset -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ImageDataset">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Image"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Mahmooud -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Mahmooud">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#GraduateStudent"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#NLP2_Unit -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#NLP2_Unit">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#NLPUnit"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#NNU -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#NNU">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Organization"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project1">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Reasoning_Research -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Reasoning_Research">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Project"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Robotics1Unit -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Robotics1Unit">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#RoboticsUnit"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Sara -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Sara">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Researcher"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Sensor1_Data -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Sensor1_Data">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#SensoryData"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Team1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Team1">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#ResearchTeam"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#VideoDataset -->
+
+    <owl:NamedIndividual rdf:about="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#VideoDataset">
+        <rdf:type rdf:resource="http://www.raghadhethnawi-ont.com/knowledge_city_ai_center#Video"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
